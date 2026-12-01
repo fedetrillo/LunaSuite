@@ -1,26 +1,27 @@
 {
-    "package_name": "LunaSuite",
-    "id": "com.fedetrillo.lunasuite",
-    "title": "LunaSuite",
-    "name": "LunaSuite",
-    "version": "1.1.2",
-    "manufacturer": "Fede Trillo",
-    "contact": "fedetrillo@gmail.com",
-    "description": "AudioSuite for LUNA: print plug-ins straight onto audio. Select a span, build a chain of up to three plug-ins, listen, and render it in place, with a tempo-synced tail, edge fades and an optional copy of the original. Several tracks at once. Getting-started guide, 7 languages.",
-    "categories": [
-        "Mixing & Mastering",
-        "Workflow"
-    ],
-    "icon": "icon.png",
-    "sdk_version": "3.1.2",
-    "min_luna_version": "3.1.2",
-    "engines": [
-        "luna"
-    ],
-    "html": "index.html",
-    "target": "window",
-    "floating": true,
-    "show_with_session": true,
-    "width": 380,
-    "height": 720
+  "package_name": "LunaSuite",
+  "id": "com.fedetrillo.lunasuite",
+  "title": "LunaSuite",
+  "name": "LunaSuite",
+  "version": "1.2.0",
+  "manufacturer": "Fede Trillo",
+  "contact": "fedetrillo@gmail.com",
+  "description": "AudioSuite for LUNA: print plug-ins straight onto audio. Select a span, build a chain of up to three plug-ins, listen, and render it in place, with a tempo-synced tail, edge fades and an optional copy of the original. Several tracks at once. Getting-started guide, 7 languages.",
+  "categories": [
+    "Mixing & Mastering",
+    "Workflow"
+  ],
+  "icon": "icon.png",
+  "sdk_version": "3.1.2",
+  "min_luna_version": "3.1.2",
+  "engines": [
+    "luna"
+  ],
+  "html": "index.html",
+  "target": "window",
+  "floating": true,
+  "show_with_session": true,
+  "width": 380,
+  "height": 720,
+  "unload_on_close": true
 }

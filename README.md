@@ -5,8 +5,7 @@ three plug-ins, listen, and render it in place, with a tempo-synced tail, edge f
 optional copy of the original. Several tracks at once.
 
 <p>
-  <img src="docs/screenshot-dark.png" alt="LunaSuite, dark theme" width="300">
-  <img src="docs/screenshot-grey.png" alt="LunaSuite, grey theme" width="300">
+  <img src="docs/screenshot.png" alt="LunaSuite" width="600">
 </p>
 
 ## Features
